@@ -4,9 +4,13 @@
 On power up the first menu displayed is - 
 ___
 `        N4TL CW Trainer
+
              >Start Trainer
+
              >Start Decoder
+
              >Set Preferences
+
              >Run PARIS Test`
 ___
 
@@ -30,12 +34,12 @@ ___
  - "Code Speed:" - Speed in wpmC [20 - 30]
  - "Character Set:" - The character set to pick from when sending
 
-         - 1=alpha, - Alpha characters in alphabetical order
-         - 2=numbers, - Just the numbers
-         - 3=special chars., - .,? and etc.
-         - 4=all alphabetic, - All of the above
-         - 5=Koch order, - Characters in Koch order
-         - 6=same - Reserved for future expansion. Same as 5 for now
+           1=alpha, - Alpha characters in alphabetical order
+           2=numbers, - Just the numbers
+           3=special chars., - .,? and etc.
+           4=all alphabetic, - All of the above
+           5=Koch order, - Characters in Koch order
+           6=same - Reserved for future expansion. Same as 5 for now
 
  - "Koch Number:" - How deep to go into the Koch table [1 - 40]
  - "Skip Characters" - Characters to skip at the beginning of the Koch table.
