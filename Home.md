@@ -13,7 +13,7 @@ ___
 Only one line of the menu can be shown at a time so the 'up' and 'down' buttons scroll through the options. In this menu the 'left' and 'right' buttons do nothing. The 'select' button starts the option currently showing.
 
 The options are - 
- - 'Start Trainer' begins sending characters and listening for the trainee's response. The characters sent are shown on the top line of the LCD. The characters received from the trainee are shown on the bottom line. If the received string does not match what was sent, the LCD backlight turns red and the same string is sent again. Pressing any of the buttons will return to the main menu.
+ - 'Start Trainer' begins sending characters and listening for the trainee's response. The characters sent are shown on the top line of the LCD. The characters received from the trainee are shown on the bottom line. If the received string does not match what was sent, the LCD back-light turns red and the same string is sent again. Pressing any of the buttons will return to the main menu.
 
  - 'Start Decoder' begins listening for Morse characters and displays them on the lower line of the display. The upper line is reserved for now. Pressing any button will return to the main menu.
 
@@ -29,12 +29,12 @@ ___
  - "Character Delay:" - The delay between characters in a group in 0.01 second increments [0 - 30]
  - "Code Speed:" - Speed in wpmC [20 - 30]
  - "Character Set:" - The character set to pick from when sending
-         * 1=alpha, - Alpha characters in alphabetical order
-         * 2=numbers, - Just the numbers
-         * 3=special chars., - .,? and etc.
-         * 4=all alphabetic, - All of the above
-         * 5=Koch order, - Characters in Koch order
-         * 6=same - Reserved for future expansion. Same as 5 for now
+         - 1=alpha, - Alpha characters in alphabetical order
+         - 2=numbers, - Just the numbers
+         - 3=special chars., - .,? and etc.
+         - 4=all alphabetic, - All of the above
+         - 5=Koch order, - Characters in Koch order
+         - 6=same - Reserved for future expansion. Same as 5 for now
  - "Koch Number:" - How deep to go into the Koch table [1 - 40]
  - "Skip Characters" - Characters to skip at the beginning of the Koch table.
  - "Out:0=key,1=spk" - Selects the output pin and analog or digital output mode.
