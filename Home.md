@@ -6,11 +6,8 @@ ___
 `        N4TL CW Trainer
 
              >Start Trainer
-
              >Start Decoder
-
              >Set Preferences
-
              >Run PARIS Test`
 ___
 
