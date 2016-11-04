@@ -3,12 +3,12 @@
 # HOW TO USE:
 On power up the first menu displayed is - 
 ___
-`        N4TL CW Trainer
+N4TL CW Trainer
 
-             >Start Trainer
-             >Start Decoder
-             >Set Preferences
-             >Run PARIS Test`
+    >Start Trainer
+    >Start Decoder
+    >Set Preferences
+    >Run PARIS Test`
 ___
 
 Only one line of the menu can be shown at a time so the 'up' and 'down' buttons scroll through the options. In this menu the 'left' and 'right' buttons do nothing. The 'select' button starts the option currently showing.
