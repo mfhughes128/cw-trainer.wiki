@@ -23,20 +23,20 @@ The options are -
 
 Selecting 'Set Preferences' from the main menu opens another menu used to set training parameters. The name of a parameter is displayed on the top line of the LCD and the parameter's current value will be displayed on the bottom line. The 'up' and 'down' buttons scroll through the parameters and the 'left and 'right' buttons decrement or increment the value. The 'select' button saves the current parameter values to EEprom and returns to the main menu.
 
-The parameters are -
- "Code Group Size:" - The number of characters to send [1 to 15]
- "Character Delay:" - The delay between characters in a group in 0.01 second increments [0 - 30]
- "Code Speed:" - Speed in wpmC [20 - 30]
- "Character Set:" - The character set to pick from when sending
-   [ 1=alpha, - Alpha characters in alphabetical order
-     2=numbers, - Just the numbers
-     3=special chars., - .,? and etc.
-     4=all alphabetic, - All of the above
-     5=Koch order, - Characters in Koch order
-     6=same - Reserved for future expansion. Same as 5 for now
-   ]
- "Koch Number:" - How deep to go into the Koch table [1 - 40]
- "Skip Characters" - Characters to skip at the beginning of the Koch table.
- "Out:0=key,1=spk" - Selects the output pin and analog or digital output mode.
-
+The parameters are:
+___
+ - "Code Group Size:" - The number of characters to send [1 to 15]
+ - "Character Delay:" - The delay between characters in a group in 0.01 second increments [0 - 30]
+ - "Code Speed:" - Speed in wpmC [20 - 30]
+ - "Character Set:" - The character set to pick from when sending
+         * 1=alpha, - Alpha characters in alphabetical order
+         * 2=numbers, - Just the numbers
+         * 3=special chars., - .,? and etc.
+         * 4=all alphabetic, - All of the above
+         * 5=Koch order, - Characters in Koch order
+         * 6=same - Reserved for future expansion. Same as 5 for now
+ - "Koch Number:" - How deep to go into the Koch table [1 - 40]
+ - "Skip Characters" - Characters to skip at the beginning of the Koch table.
+ - "Out:0=key,1=spk" - Selects the output pin and analog or digital output mode.
+___
 The values of these parameters are restored from EEPROM on power up.
