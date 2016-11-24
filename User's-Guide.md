@@ -1,6 +1,5 @@
 ``Welcome to the cw-trainer wiki!
 
-# HOW TO USE:
 On power up the first menu displayed is - 
 ___
 N4TL CW Trainer
